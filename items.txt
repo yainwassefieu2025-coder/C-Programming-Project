@@ -1,0 +1,11 @@
+# Items for sale, one per line:  <name> <starting_price> <seconds>
+# The last two numbers are the price and the countdown; everything before
+# them is the name. Names may use letters, digits, spaces, _ - ' and .
+# (max 48 characters).
+Moksh Hair                 275    60
+Diego Curiel Turtleneck     30    60
+Emmanuela british accent   200    60
+Moksh boxers                70    60
+Parth earring              100    60
+David middle part          150    60
+Professor Suzan Heart     1000    60

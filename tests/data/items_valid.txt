@@ -1,0 +1,6 @@
+# name            price  seconds
+Vintage_Guitar    150    45
+
+Old_Map           40     30
+   # indented comment
+Signed_Football   80     30
